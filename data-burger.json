@@ -1,0 +1,342 @@
+{
+ "slug": "burger",
+ "name": {
+  "ar": "برجر هاوس",
+  "en": "Burger House"
+ },
+ "tagline": {
+  "ar": "برجر مشوي على الفحم",
+  "en": "Charcoal-grilled burgers"
+ },
+ "logoIcon": "burger",
+ "hours": {
+  "ar": "يومياً 12 ظ - 3 ص"
+ },
+ "area": {
+  "ar": "سيدي بشر، الإسكندرية"
+ },
+ "whatsapp": "",
+ "colors": {
+  "primary": "#b3141b",
+  "accent": "#ffb703"
+ },
+ "theme": "dark",
+ "currency": {
+  "ar": "ج.م",
+  "en": "EGP"
+ },
+ "delivery": [
+  {
+   "zone": {
+    "ar": "داخل المنطقة",
+    "en": "Inside the area"
+   },
+   "fee": 20
+  },
+  {
+   "zone": {
+    "ar": "مناطق قريبة",
+    "en": "Nearby areas"
+   },
+   "fee": 35
+  }
+ ],
+ "demo": true,
+ "categories": [
+  {
+   "id": "c0",
+   "name": {
+    "ar": "برجر",
+    "en": "Burgers"
+   },
+   "icon": "burger",
+   "items": [
+    {
+     "id": "i1",
+     "name": {
+      "ar": "كلاسيك",
+      "en": "Classic"
+     },
+     "desc": {
+      "ar": "160 جم لحم، جبن شيدر، خس، طماطم"
+     },
+     "available": true,
+     "variants": [
+      {
+       "name": {
+        "ar": "ساندوتش",
+        "en": "Single"
+       },
+       "price": 130
+      },
+      {
+       "name": {
+        "ar": "كومبو",
+        "en": "Combo"
+       },
+       "price": 175
+      }
+     ]
+    },
+    {
+     "id": "i2",
+     "name": {
+      "ar": "دبل تشيز",
+      "en": "Double cheese"
+     },
+     "desc": {
+      "ar": "160 جم دبل لحم وجبن مضاعف"
+     },
+     "available": true,
+     "variants": [
+      {
+       "name": {
+        "ar": "ساندوتش",
+        "en": "Single"
+       },
+       "price": 175
+      },
+      {
+       "name": {
+        "ar": "كومبو",
+        "en": "Combo"
+       },
+       "price": 215
+      }
+     ]
+    },
+    {
+     "id": "i3",
+     "name": {
+      "ar": "سموكي باربيكيو",
+      "en": "Smoky BBQ"
+     },
+     "desc": {
+      "ar": "صوص باربيكيو، بصل مقرمش، بيكون"
+     },
+     "available": true,
+     "variants": [
+      {
+       "name": {
+        "ar": "ساندوتش",
+        "en": "Single"
+       },
+       "price": 165
+      },
+      {
+       "name": {
+        "ar": "كومبو",
+        "en": "Combo"
+       },
+       "price": 205
+      }
+     ]
+    },
+    {
+     "id": "i4",
+     "name": {
+      "ar": "مشروم سويس",
+      "en": "Mushroom Swiss"
+     },
+     "desc": {
+      "ar": "مشروم سوتيه وجبن سويسري"
+     },
+     "available": true,
+     "variants": [
+      {
+       "name": {
+        "ar": "ساندوتش",
+        "en": "Single"
+       },
+       "price": 160
+      },
+      {
+       "name": {
+        "ar": "كومبو",
+        "en": "Combo"
+       },
+       "price": 200
+      }
+     ]
+    },
+    {
+     "id": "i5",
+     "name": {
+      "ar": "تشيكن كرسبي",
+      "en": "Crispy chicken"
+     },
+     "desc": {
+      "ar": "صدور مقرمشة وصوص رانش"
+     },
+     "available": true,
+     "variants": [
+      {
+       "name": {
+        "ar": "ساندوتش",
+        "en": "Single"
+       },
+       "price": 120
+      },
+      {
+       "name": {
+        "ar": "كومبو",
+        "en": "Combo"
+       },
+       "price": 160
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "name": {
+    "ar": "وجبات سريعة",
+    "en": "Fast food"
+   },
+   "icon": "wrap",
+   "items": [
+    {
+     "id": "i6",
+     "name": {
+      "ar": "هوت دوج",
+      "en": "Hot dog"
+     },
+     "desc": {
+      "ar": "سجق بقري وصوص الخردل"
+     },
+     "available": true,
+     "price": 90
+    },
+    {
+     "id": "i7",
+     "name": {
+      "ar": "ساندوتش تشيكن رانش",
+      "en": "Chicken ranch wrap"
+     },
+     "desc": {
+      "ar": "راب دجاج مشوي"
+     },
+     "available": true,
+     "price": 100
+    },
+    {
+     "id": "i8",
+     "name": {
+      "ar": "ناجتس 8 قطع",
+      "en": "Nuggets (8 pcs)"
+     },
+     "desc": {
+      "ar": "مع صوصين"
+     },
+     "available": true,
+     "price": 85
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "name": {
+    "ar": "جانبية",
+    "en": "Sides"
+   },
+   "icon": "fries",
+   "items": [
+    {
+     "id": "i9",
+     "name": {
+      "ar": "بطاطس كلاسيك",
+      "en": "Classic fries"
+     },
+     "desc": {
+      "ar": "مملحة"
+     },
+     "available": true,
+     "price": 40
+    },
+    {
+     "id": "i10",
+     "name": {
+      "ar": "بطاطس بالجبن",
+      "en": "Cheese fries"
+     },
+     "desc": {
+      "ar": "صوص شيدر"
+     },
+     "available": true,
+     "price": 60
+    },
+    {
+     "id": "i11",
+     "name": {
+      "ar": "أصابع موتزاريلا",
+      "en": "Mozzarella sticks"
+     },
+     "desc": {
+      "ar": "6 قطع"
+     },
+     "available": true,
+     "price": 75
+    },
+    {
+     "id": "i12",
+     "name": {
+      "ar": "أطواق بصل",
+      "en": "Onion rings"
+     },
+     "desc": {
+      "ar": "مقرمشة"
+     },
+     "available": true,
+     "price": 50
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "name": {
+    "ar": "مشروبات",
+    "en": "Drinks"
+   },
+   "icon": "soda",
+   "items": [
+    {
+     "id": "i13",
+     "name": {
+      "ar": "مشروب غازي",
+      "en": "Soft drink"
+     },
+     "desc": {
+      "ar": "علبة 330 مل"
+     },
+     "available": true,
+     "price": 25
+    },
+    {
+     "id": "i14",
+     "name": {
+      "ar": "ميلك شيك فانيليا",
+      "en": "Vanilla milkshake"
+     },
+     "desc": {
+      "ar": "كريمي"
+     },
+     "available": true,
+     "price": 65
+    },
+    {
+     "id": "i15",
+     "name": {
+      "ar": "ميلك شيك أوريو",
+      "en": "Oreo milkshake"
+     },
+     "desc": {
+      "ar": "كريمي"
+     },
+     "available": true,
+     "price": 70
+    }
+   ]
+  }
+ ]
+}
