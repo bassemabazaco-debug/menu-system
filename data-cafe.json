@@ -1,0 +1,336 @@
+{
+ "slug": "cafe",
+ "name": {
+  "ar": "بن وقهوة",
+  "en": "Bunn & Qahwa"
+ },
+ "tagline": {
+  "ar": "كافيه ومحمصة قهوة",
+  "en": "Cafe & coffee roastery"
+ },
+ "logoIcon": "cup",
+ "hours": {
+  "ar": "يومياً 8 ص - 1 ص"
+ },
+ "area": {
+  "ar": "سموحة، الإسكندرية"
+ },
+ "whatsapp": "",
+ "colors": {
+  "primary": "#3b2417",
+  "accent": "#c98b4a"
+ },
+ "theme": "dark",
+ "currency": {
+  "ar": "ج.م",
+  "en": "EGP"
+ },
+ "delivery": [
+  {
+   "zone": {
+    "ar": "داخل المنطقة",
+    "en": "Inside the area"
+   },
+   "fee": 20
+  },
+  {
+   "zone": {
+    "ar": "مناطق قريبة",
+    "en": "Nearby areas"
+   },
+   "fee": 35
+  }
+ ],
+ "demo": true,
+ "categories": [
+  {
+   "id": "c0",
+   "name": {
+    "ar": "قهوة ساخنة",
+    "en": "Hot coffee"
+   },
+   "icon": "cup",
+   "items": [
+    {
+     "id": "i1",
+     "name": {
+      "ar": "اسبريسو",
+      "en": "Espresso"
+     },
+     "desc": {
+      "ar": "شوت مركز من بن محمص يومياً"
+     },
+     "available": true,
+     "price": 45
+    },
+    {
+     "id": "i2",
+     "name": {
+      "ar": "كابتشينو",
+      "en": "Cappuccino"
+     },
+     "desc": {
+      "ar": "اسبريسو مع حليب مبخّر ورغوة"
+     },
+     "available": true,
+     "variants": [
+      {
+       "name": {
+        "ar": "وسط",
+        "en": "Medium"
+       },
+       "price": 60
+      },
+      {
+       "name": {
+        "ar": "كبير",
+        "en": "Large"
+       },
+       "price": 75
+      }
+     ]
+    },
+    {
+     "id": "i3",
+     "name": {
+      "ar": "لاتيه",
+      "en": "Latte"
+     },
+     "desc": {
+      "ar": "حليب كريمي واسبريسو"
+     },
+     "available": true,
+     "variants": [
+      {
+       "name": {
+        "ar": "وسط",
+        "en": "Medium"
+       },
+       "price": 65
+      },
+      {
+       "name": {
+        "ar": "كبير",
+        "en": "Large"
+       },
+       "price": 80
+      }
+     ]
+    },
+    {
+     "id": "i4",
+     "name": {
+      "ar": "فلات وايت",
+      "en": "Flat white"
+     },
+     "desc": {
+      "ar": "شوت مزدوج وحليب ناعم"
+     },
+     "available": true,
+     "price": 70
+    },
+    {
+     "id": "i5",
+     "name": {
+      "ar": "قهوة تركي",
+      "en": "Turkish coffee"
+     },
+     "desc": {
+      "ar": "بن برازيلي، سادة أو مظبوط"
+     },
+     "available": true,
+     "price": 40
+    },
+    {
+     "id": "i6",
+     "name": {
+      "ar": "موكا",
+      "en": "Mocha"
+     },
+     "desc": {
+      "ar": "اسبريسو وشوكولاتة وحليب"
+     },
+     "available": true,
+     "price": 75
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "name": {
+    "ar": "قهوة باردة",
+    "en": "Iced coffee"
+   },
+   "icon": "iced",
+   "items": [
+    {
+     "id": "i7",
+     "name": {
+      "ar": "آيس لاتيه",
+      "en": "Iced latte"
+     },
+     "desc": {
+      "ar": "اسبريسو وحليب وثلج"
+     },
+     "available": true,
+     "variants": [
+      {
+       "name": {
+        "ar": "وسط",
+        "en": "Medium"
+       },
+       "price": 70
+      },
+      {
+       "name": {
+        "ar": "كبير",
+        "en": "Large"
+       },
+       "price": 85
+      }
+     ]
+    },
+    {
+     "id": "i8",
+     "name": {
+      "ar": "كولد برو",
+      "en": "Cold brew"
+     },
+     "desc": {
+      "ar": "منقوع 18 ساعة"
+     },
+     "available": true,
+     "price": 80
+    },
+    {
+     "id": "i9",
+     "name": {
+      "ar": "آيس موكا",
+      "en": "Iced mocha"
+     },
+     "desc": {
+      "ar": "شوكولاتة وقهوة وكريمة"
+     },
+     "available": true,
+     "price": 85
+    },
+    {
+     "id": "i10",
+     "name": {
+      "ar": "فرابيه كراميل",
+      "en": "Caramel frappe"
+     },
+     "desc": {
+      "ar": "مثلج بصوص الكراميل"
+     },
+     "available": true,
+     "price": 90
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "name": {
+    "ar": "حلويات ومعجنات",
+    "en": "Sweets & pastries"
+   },
+   "icon": "cake",
+   "items": [
+    {
+     "id": "i11",
+     "name": {
+      "ar": "كرواسون زبدة",
+      "en": "Butter croissant"
+     },
+     "desc": {
+      "ar": "طازج كل صباح"
+     },
+     "available": true,
+     "price": 50
+    },
+    {
+     "id": "i12",
+     "name": {
+      "ar": "تشيز كيك",
+      "en": "Cheesecake"
+     },
+     "desc": {
+      "ar": "بصوص التوت"
+     },
+     "available": true,
+     "price": 95
+    },
+    {
+     "id": "i13",
+     "name": {
+      "ar": "براوني دافئ",
+      "en": "Warm brownie"
+     },
+     "desc": {
+      "ar": "مع آيس كريم فانيليا"
+     },
+     "available": true,
+     "price": 85
+    },
+    {
+     "id": "i14",
+     "name": {
+      "ar": "كوكيز شوكولاتة",
+      "en": "Chocolate cookie"
+     },
+     "desc": {
+      "ar": "كوكيز كبيرة"
+     },
+     "available": true,
+     "price": 40
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "name": {
+    "ar": "مشروبات أخرى",
+    "en": "Other drinks"
+   },
+   "icon": "juice",
+   "items": [
+    {
+     "id": "i15",
+     "name": {
+      "ar": "عصير برتقال طازج",
+      "en": "Fresh orange juice"
+     },
+     "desc": {
+      "ar": "بدون سكر مضاف"
+     },
+     "available": true,
+     "price": 55
+    },
+    {
+     "id": "i16",
+     "name": {
+      "ar": "ليموناضة نعناع",
+      "en": "Mint lemonade"
+     },
+     "desc": {
+      "ar": "منعشة"
+     },
+     "available": true,
+     "price": 45
+    },
+    {
+     "id": "i17",
+     "name": {
+      "ar": "شاي أخضر",
+      "en": "Green tea"
+     },
+     "desc": {
+      "ar": "ساخن أو مثلج"
+     },
+     "available": true,
+     "price": 35
+    }
+   ]
+  }
+ ]
+}
