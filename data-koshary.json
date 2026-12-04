@@ -1,0 +1,255 @@
+{
+ "slug": "koshary",
+ "name": {
+  "ar": "كشري الحارة",
+  "en": "Koshary El Hara"
+ },
+ "tagline": {
+  "ar": "كشري ووجبات مصرية أصلية",
+  "en": "Koshary and Egyptian classics"
+ },
+ "logoIcon": "bowl",
+ "hours": {
+  "ar": "يومياً 10 ص - 12 م"
+ },
+ "area": {
+  "ar": "محرم بك، الإسكندرية"
+ },
+ "whatsapp": "",
+ "colors": {
+  "primary": "#c2410c",
+  "accent": "#fbbf24"
+ },
+ "theme": "dark",
+ "currency": {
+  "ar": "ج.م",
+  "en": "EGP"
+ },
+ "delivery": [
+  {
+   "zone": {
+    "ar": "داخل المنطقة",
+    "en": "Inside the area"
+   },
+   "fee": 20
+  },
+  {
+   "zone": {
+    "ar": "مناطق قريبة",
+    "en": "Nearby areas"
+   },
+   "fee": 35
+  }
+ ],
+ "demo": true,
+ "categories": [
+  {
+   "id": "c0",
+   "name": {
+    "ar": "كشري",
+    "en": "Koshary"
+   },
+   "icon": "bowl",
+   "items": [
+    {
+     "id": "i1",
+     "name": {
+      "ar": "كشري صغير",
+      "en": "Koshary small"
+     },
+     "desc": {
+      "ar": "أرز ومكرونة وعدس وحمص وصلصة"
+     },
+     "available": true,
+     "price": 35
+    },
+    {
+     "id": "i2",
+     "name": {
+      "ar": "كشري وسط",
+      "en": "Koshary medium"
+     },
+     "desc": {
+      "ar": "الحجم المناسب لفرد"
+     },
+     "available": true,
+     "price": 50
+    },
+    {
+     "id": "i3",
+     "name": {
+      "ar": "كشري كبير",
+      "en": "Koshary large"
+     },
+     "desc": {
+      "ar": "يكفي شخصين"
+     },
+     "available": true,
+     "price": 70
+    },
+    {
+     "id": "i4",
+     "name": {
+      "ar": "كشري بالدجاج",
+      "en": "Koshary with chicken"
+     },
+     "desc": {
+      "ar": "مع قطع دجاج مشوية"
+     },
+     "available": true,
+     "price": 95
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "name": {
+    "ar": "أطباق مصرية",
+    "en": "Egyptian dishes"
+   },
+   "icon": "plate",
+   "items": [
+    {
+     "id": "i5",
+     "name": {
+      "ar": "ملوخية بالأرز",
+      "en": "Molokhia with rice"
+     },
+     "desc": {
+      "ar": "مع ربع فراخ"
+     },
+     "available": true,
+     "price": 85
+    },
+    {
+     "id": "i6",
+     "name": {
+      "ar": "محشي مشكل",
+      "en": "Mixed mahshi"
+     },
+     "desc": {
+      "ar": "كرنب وورق عنب وفلفل"
+     },
+     "available": true,
+     "price": 80
+    },
+    {
+     "id": "i7",
+     "name": {
+      "ar": "مكرونة بشاميل",
+      "en": "Baked béchamel pasta"
+     },
+     "desc": {
+      "ar": "فرن"
+     },
+     "available": true,
+     "price": 60
+    },
+    {
+     "id": "i8",
+     "name": {
+      "ar": "حواوشي",
+      "en": "Hawawshi"
+     },
+     "desc": {
+      "ar": "لحم مفروم بخبز بلدي"
+     },
+     "available": true,
+     "price": 75
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "name": {
+    "ar": "إضافات",
+    "en": "Extras"
+   },
+   "icon": "salad",
+   "items": [
+    {
+     "id": "i9",
+     "name": {
+      "ar": "طاجن أرز بلبن",
+      "en": "Rice pudding"
+     },
+     "desc": {
+      "ar": "فرن"
+     },
+     "available": true,
+     "price": 35
+    },
+    {
+     "id": "i10",
+     "name": {
+      "ar": "سلطة خضراء",
+      "en": "Green salad"
+     },
+     "desc": {
+      "ar": ""
+     },
+     "available": true,
+     "price": 20
+    },
+    {
+     "id": "i11",
+     "name": {
+      "ar": "طحينة وبابا غنوج",
+      "en": "Tahini & baba ghanoush"
+     },
+     "desc": {
+      "ar": ""
+     },
+     "available": true,
+     "price": 25
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "name": {
+    "ar": "مشروبات",
+    "en": "Drinks"
+   },
+   "icon": "juice",
+   "items": [
+    {
+     "id": "i12",
+     "name": {
+      "ar": "عصير قصب",
+      "en": "Sugarcane juice"
+     },
+     "desc": {
+      "ar": "طازج"
+     },
+     "available": true,
+     "price": 30
+    },
+    {
+     "id": "i13",
+     "name": {
+      "ar": "عرقسوس",
+      "en": "Licorice drink"
+     },
+     "desc": {
+      "ar": "بارد"
+     },
+     "available": true,
+     "price": 20
+    },
+    {
+     "id": "i14",
+     "name": {
+      "ar": "شاي بنعناع",
+      "en": "Mint tea"
+     },
+     "desc": {
+      "ar": ""
+     },
+     "available": true,
+     "price": 15
+    }
+   ]
+  }
+ ]
+}
