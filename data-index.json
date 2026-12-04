@@ -1,0 +1,98 @@
+[
+ {
+  "slug": "cafe",
+  "name": {
+   "ar": "بن وقهوة",
+   "en": "Bunn & Qahwa"
+  },
+  "tagline": {
+   "ar": "كافيه ومحمصة قهوة",
+   "en": "Cafe & coffee roastery"
+  },
+  "logoIcon": "cup",
+  "colors": {
+   "primary": "#3b2417",
+   "accent": "#c98b4a"
+  }
+ },
+ {
+  "slug": "burger",
+  "name": {
+   "ar": "برجر هاوس",
+   "en": "Burger House"
+  },
+  "tagline": {
+   "ar": "برجر مشوي على الفحم",
+   "en": "Charcoal-grilled burgers"
+  },
+  "logoIcon": "burger",
+  "colors": {
+   "primary": "#b3141b",
+   "accent": "#ffb703"
+  }
+ },
+ {
+  "slug": "pizza",
+  "name": {
+   "ar": "نابولي بيتزا",
+   "en": "Napoli Pizza"
+  },
+  "tagline": {
+   "ar": "بيتزا إيطالية بعجين مخمر",
+   "en": "Italian pizza, slow-fermented dough"
+  },
+  "logoIcon": "pizza",
+  "colors": {
+   "primary": "#1f6f3a",
+   "accent": "#d62828"
+  }
+ },
+ {
+  "slug": "koshary",
+  "name": {
+   "ar": "كشري الحارة",
+   "en": "Koshary El Hara"
+  },
+  "tagline": {
+   "ar": "كشري ووجبات مصرية أصلية",
+   "en": "Koshary and Egyptian classics"
+  },
+  "logoIcon": "bowl",
+  "colors": {
+   "primary": "#c2410c",
+   "accent": "#fbbf24"
+  }
+ },
+ {
+  "slug": "seafood",
+  "name": {
+   "ar": "سمك الميناء",
+   "en": "El Mina Seafood"
+  },
+  "tagline": {
+   "ar": "مأكولات بحرية طازجة من الميناء",
+   "en": "Fresh seafood from the port"
+  },
+  "logoIcon": "fish",
+  "colors": {
+   "primary": "#0b4f79",
+   "accent": "#38bdf8"
+  }
+ },
+ {
+  "slug": "sweets",
+  "name": {
+   "ar": "سكر زيادة",
+   "en": "Sokkar Ziyada"
+  },
+  "tagline": {
+   "ar": "حلويات شرقي وغربي ومثلجات",
+   "en": "Oriental and western sweets and ice cream"
+  },
+  "logoIcon": "cake",
+  "colors": {
+   "primary": "#be185d",
+   "accent": "#f9a8d4"
+  }
+ }
+]
