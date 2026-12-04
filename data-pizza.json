@@ -1,0 +1,387 @@
+{
+ "slug": "pizza",
+ "name": {
+  "ar": "نابولي بيتزا",
+  "en": "Napoli Pizza"
+ },
+ "tagline": {
+  "ar": "بيتزا إيطالية بعجين مخمر",
+  "en": "Italian pizza, slow-fermented dough"
+ },
+ "logoIcon": "pizza",
+ "hours": {
+  "ar": "يومياً 12 ظ - 2 ص"
+ },
+ "area": {
+  "ar": "جليم، الإسكندرية"
+ },
+ "whatsapp": "",
+ "colors": {
+  "primary": "#1f6f3a",
+  "accent": "#d62828"
+ },
+ "theme": "dark",
+ "currency": {
+  "ar": "ج.م",
+  "en": "EGP"
+ },
+ "delivery": [
+  {
+   "zone": {
+    "ar": "داخل المنطقة",
+    "en": "Inside the area"
+   },
+   "fee": 20
+  },
+  {
+   "zone": {
+    "ar": "مناطق قريبة",
+    "en": "Nearby areas"
+   },
+   "fee": 35
+  }
+ ],
+ "demo": true,
+ "categories": [
+  {
+   "id": "c0",
+   "name": {
+    "ar": "بيتزا",
+    "en": "Pizza"
+   },
+   "icon": "pizza",
+   "items": [
+    {
+     "id": "i1",
+     "name": {
+      "ar": "مارجريتا",
+      "en": "Margherita"
+     },
+     "desc": {
+      "ar": "صلصة طماطم، موتزاريلا، ريحان"
+     },
+     "available": true,
+     "variants": [
+      {
+       "name": {
+        "ar": "صغير",
+        "en": "Small"
+       },
+       "price": 120
+      },
+      {
+       "name": {
+        "ar": "وسط",
+        "en": "Medium"
+       },
+       "price": 150
+      },
+      {
+       "name": {
+        "ar": "كبير",
+        "en": "Large"
+       },
+       "price": 190
+      }
+     ]
+    },
+    {
+     "id": "i2",
+     "name": {
+      "ar": "بيبروني",
+      "en": "Pepperoni"
+     },
+     "desc": {
+      "ar": "بيبروني بقري وموتزاريلا"
+     },
+     "available": true,
+     "variants": [
+      {
+       "name": {
+        "ar": "صغير",
+        "en": "Small"
+       },
+       "price": 150
+      },
+      {
+       "name": {
+        "ar": "وسط",
+        "en": "Medium"
+       },
+       "price": 185
+      },
+      {
+       "name": {
+        "ar": "كبير",
+        "en": "Large"
+       },
+       "price": 225
+      }
+     ]
+    },
+    {
+     "id": "i3",
+     "name": {
+      "ar": "سوبريم",
+      "en": "Supreme"
+     },
+     "desc": {
+      "ar": "خضار ولحم مفروم وزيتون"
+     },
+     "available": true,
+     "variants": [
+      {
+       "name": {
+        "ar": "صغير",
+        "en": "Small"
+       },
+       "price": 165
+      },
+      {
+       "name": {
+        "ar": "وسط",
+        "en": "Medium"
+       },
+       "price": 200
+      },
+      {
+       "name": {
+        "ar": "كبير",
+        "en": "Large"
+       },
+       "price": 240
+      }
+     ]
+    },
+    {
+     "id": "i4",
+     "name": {
+      "ar": "أربع أجبان",
+      "en": "Four cheese"
+     },
+     "desc": {
+      "ar": "موتزاريلا، شيدر، رومي، بارميزان"
+     },
+     "available": true,
+     "variants": [
+      {
+       "name": {
+        "ar": "صغير",
+        "en": "Small"
+       },
+       "price": 170
+      },
+      {
+       "name": {
+        "ar": "وسط",
+        "en": "Medium"
+       },
+       "price": 205
+      },
+      {
+       "name": {
+        "ar": "كبير",
+        "en": "Large"
+       },
+       "price": 245
+      }
+     ]
+    },
+    {
+     "id": "i5",
+     "name": {
+      "ar": "دجاج باربيكيو",
+      "en": "BBQ chicken"
+     },
+     "desc": {
+      "ar": "صوص باربيكيو وبصل"
+     },
+     "available": true,
+     "variants": [
+      {
+       "name": {
+        "ar": "صغير",
+        "en": "Small"
+       },
+       "price": 155
+      },
+      {
+       "name": {
+        "ar": "وسط",
+        "en": "Medium"
+       },
+       "price": 190
+      },
+      {
+       "name": {
+        "ar": "كبير",
+        "en": "Large"
+       },
+       "price": 230
+      }
+     ]
+    },
+    {
+     "id": "i6",
+     "name": {
+      "ar": "سي فود",
+      "en": "Seafood"
+     },
+     "desc": {
+      "ar": "جمبري وكاليماري"
+     },
+     "available": true,
+     "variants": [
+      {
+       "name": {
+        "ar": "صغير",
+        "en": "Small"
+       },
+       "price": 210
+      },
+      {
+       "name": {
+        "ar": "وسط",
+        "en": "Medium"
+       },
+       "price": 250
+      },
+      {
+       "name": {
+        "ar": "كبير",
+        "en": "Large"
+       },
+       "price": 290
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "name": {
+    "ar": "باستا",
+    "en": "Pasta"
+   },
+   "icon": "bowl",
+   "items": [
+    {
+     "id": "i7",
+     "name": {
+      "ar": "ألفريدو دجاج",
+      "en": "Chicken alfredo"
+     },
+     "desc": {
+      "ar": "كريمة ومشروم"
+     },
+     "available": true,
+     "price": 130
+    },
+    {
+     "id": "i8",
+     "name": {
+      "ar": "بولونيز",
+      "en": "Bolognese"
+     },
+     "desc": {
+      "ar": "صلصة لحم بطيئة"
+     },
+     "available": true,
+     "price": 135
+    },
+    {
+     "id": "i9",
+     "name": {
+      "ar": "أرابياتا",
+      "en": "Arrabbiata"
+     },
+     "desc": {
+      "ar": "صلصة طماطم حارة"
+     },
+     "available": true,
+     "price": 110
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "name": {
+    "ar": "مقبلات",
+    "en": "Starters"
+   },
+   "icon": "salad",
+   "items": [
+    {
+     "id": "i10",
+     "name": {
+      "ar": "سلطة سيزر",
+      "en": "Caesar salad"
+     },
+     "desc": {
+      "ar": "دجاج مشوي وبارميزان"
+     },
+     "available": true,
+     "price": 90
+    },
+    {
+     "id": "i11",
+     "name": {
+      "ar": "عيش بالثوم",
+      "en": "Garlic bread"
+     },
+     "desc": {
+      "ar": "6 قطع بالجبن"
+     },
+     "available": true,
+     "price": 55
+    },
+    {
+     "id": "i12",
+     "name": {
+      "ar": "شوربة طماطم",
+      "en": "Tomato soup"
+     },
+     "desc": {
+      "ar": "مع خبز محمص"
+     },
+     "available": true,
+     "price": 45
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "name": {
+    "ar": "مشروبات",
+    "en": "Drinks"
+   },
+   "icon": "soda",
+   "items": [
+    {
+     "id": "i13",
+     "name": {
+      "ar": "مياه غازية",
+      "en": "Soda"
+     },
+     "desc": {
+      "ar": "علبة"
+     },
+     "available": true,
+     "price": 25
+    },
+    {
+     "id": "i14",
+     "name": {
+      "ar": "عصير ليمون",
+      "en": "Lemon juice"
+     },
+     "desc": {
+      "ar": "طازج"
+     },
+     "available": true,
+     "price": 40
+    }
+   ]
+  }
+ ]
+}
