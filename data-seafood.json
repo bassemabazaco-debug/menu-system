@@ -1,0 +1,243 @@
+{
+ "slug": "seafood",
+ "name": {
+  "ar": "سمك الميناء",
+  "en": "El Mina Seafood"
+ },
+ "tagline": {
+  "ar": "مأكولات بحرية طازجة من الميناء",
+  "en": "Fresh seafood from the port"
+ },
+ "logoIcon": "fish",
+ "hours": {
+  "ar": "يومياً 1 ظ - 1 ص"
+ },
+ "area": {
+  "ar": "الأنفوشي، الإسكندرية"
+ },
+ "whatsapp": "",
+ "colors": {
+  "primary": "#0b4f79",
+  "accent": "#38bdf8"
+ },
+ "theme": "dark",
+ "currency": {
+  "ar": "ج.م",
+  "en": "EGP"
+ },
+ "delivery": [
+  {
+   "zone": {
+    "ar": "داخل المنطقة",
+    "en": "Inside the area"
+   },
+   "fee": 20
+  },
+  {
+   "zone": {
+    "ar": "مناطق قريبة",
+    "en": "Nearby areas"
+   },
+   "fee": 35
+  }
+ ],
+ "demo": true,
+ "categories": [
+  {
+   "id": "c0",
+   "name": {
+    "ar": "أسماك",
+    "en": "Fish"
+   },
+   "icon": "fish",
+   "items": [
+    {
+     "id": "i1",
+     "name": {
+      "ar": "سمك بوري مشوي",
+      "en": "Grilled mullet"
+     },
+     "desc": {
+      "ar": "للكيلو، مع سلطة وأرز"
+     },
+     "available": true,
+     "price": 420
+    },
+    {
+     "id": "i2",
+     "name": {
+      "ar": "سمك دنيس",
+      "en": "Sea bream"
+     },
+     "desc": {
+      "ar": "للكيلو، مشوي أو مقلي"
+     },
+     "available": true,
+     "price": 520
+    },
+    {
+     "id": "i3",
+     "name": {
+      "ar": "سمك قاروص",
+      "en": "Sea bass"
+     },
+     "desc": {
+      "ar": "للكيلو"
+     },
+     "available": true,
+     "price": 560
+    },
+    {
+     "id": "i4",
+     "name": {
+      "ar": "فيليه سمك",
+      "en": "Fish fillet"
+     },
+     "desc": {
+      "ar": "وجبة، مع بطاطس"
+     },
+     "available": true,
+     "price": 190
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "name": {
+    "ar": "جمبري وكاليماري",
+    "en": "Shrimp & calamari"
+   },
+   "icon": "shrimp",
+   "items": [
+    {
+     "id": "i5",
+     "name": {
+      "ar": "جمبري جامبو",
+      "en": "Jumbo shrimp"
+     },
+     "desc": {
+      "ar": "نصف كيلو، مشوي أو بالثوم"
+     },
+     "available": true,
+     "price": 480
+    },
+    {
+     "id": "i6",
+     "name": {
+      "ar": "جمبري طاجن",
+      "en": "Shrimp casserole"
+     },
+     "desc": {
+      "ar": "بالصلصة والجبن"
+     },
+     "available": true,
+     "price": 260
+    },
+    {
+     "id": "i7",
+     "name": {
+      "ar": "كاليماري مقلي",
+      "en": "Fried calamari"
+     },
+     "desc": {
+      "ar": "مقرمش مع تارتار"
+     },
+     "available": true,
+     "price": 210
+    },
+    {
+     "id": "i8",
+     "name": {
+      "ar": "صينية مشكل بحري",
+      "en": "Mixed seafood tray"
+     },
+     "desc": {
+      "ar": "تكفي شخصين"
+     },
+     "available": true,
+     "price": 650
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "name": {
+    "ar": "شوربة وسلطات",
+    "en": "Soup & salads"
+   },
+   "icon": "bowl",
+   "items": [
+    {
+     "id": "i9",
+     "name": {
+      "ar": "شوربة سي فود",
+      "en": "Seafood soup"
+     },
+     "desc": {
+      "ar": ""
+     },
+     "available": true,
+     "price": 95
+    },
+    {
+     "id": "i10",
+     "name": {
+      "ar": "سلطة طحينة",
+      "en": "Tahini salad"
+     },
+     "desc": {
+      "ar": ""
+     },
+     "available": true,
+     "price": 30
+    },
+    {
+     "id": "i11",
+     "name": {
+      "ar": "سلطة جرجير",
+      "en": "Arugula salad"
+     },
+     "desc": {
+      "ar": ""
+     },
+     "available": true,
+     "price": 30
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "name": {
+    "ar": "مشروبات",
+    "en": "Drinks"
+   },
+   "icon": "soda",
+   "items": [
+    {
+     "id": "i12",
+     "name": {
+      "ar": "مياه غازية",
+      "en": "Soda"
+     },
+     "desc": {
+      "ar": ""
+     },
+     "available": true,
+     "price": 25
+    },
+    {
+     "id": "i13",
+     "name": {
+      "ar": "عصير ليمون",
+      "en": "Lemon juice"
+     },
+     "desc": {
+      "ar": ""
+     },
+     "available": true,
+     "price": 40
+    }
+   ]
+  }
+ ]
+}
