@@ -1,0 +1,255 @@
+{
+ "slug": "sweets",
+ "name": {
+  "ar": "سكر زيادة",
+  "en": "Sokkar Ziyada"
+ },
+ "tagline": {
+  "ar": "حلويات شرقي وغربي ومثلجات",
+  "en": "Oriental and western sweets and ice cream"
+ },
+ "logoIcon": "cake",
+ "hours": {
+  "ar": "يومياً 11 ص - 2 ص"
+ },
+ "area": {
+  "ar": "كفر عبده، الإسكندرية"
+ },
+ "whatsapp": "",
+ "colors": {
+  "primary": "#be185d",
+  "accent": "#f9a8d4"
+ },
+ "theme": "dark",
+ "currency": {
+  "ar": "ج.م",
+  "en": "EGP"
+ },
+ "delivery": [
+  {
+   "zone": {
+    "ar": "داخل المنطقة",
+    "en": "Inside the area"
+   },
+   "fee": 20
+  },
+  {
+   "zone": {
+    "ar": "مناطق قريبة",
+    "en": "Nearby areas"
+   },
+   "fee": 35
+  }
+ ],
+ "demo": true,
+ "categories": [
+  {
+   "id": "c0",
+   "name": {
+    "ar": "كيك وتورتات",
+    "en": "Cakes"
+   },
+   "icon": "cake",
+   "items": [
+    {
+     "id": "i1",
+     "name": {
+      "ar": "تورتة شوكولاتة",
+      "en": "Chocolate cake"
+     },
+     "desc": {
+      "ar": "قطعة، ثلاث طبقات"
+     },
+     "available": true,
+     "price": 85
+    },
+    {
+     "id": "i2",
+     "name": {
+      "ar": "ريد فيلفت",
+      "en": "Red velvet"
+     },
+     "desc": {
+      "ar": "قطعة بكريمة الجبن"
+     },
+     "available": true,
+     "price": 90
+    },
+    {
+     "id": "i3",
+     "name": {
+      "ar": "تشيز كيك فراولة",
+      "en": "Strawberry cheesecake"
+     },
+     "desc": {
+      "ar": "قطعة"
+     },
+     "available": true,
+     "price": 80
+    },
+    {
+     "id": "i4",
+     "name": {
+      "ar": "ميني كيك علبة",
+      "en": "Mini cake box"
+     },
+     "desc": {
+      "ar": "6 قطع منوعة"
+     },
+     "available": true,
+     "price": 150
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "name": {
+    "ar": "شرقي",
+    "en": "Oriental"
+   },
+   "icon": "star",
+   "items": [
+    {
+     "id": "i5",
+     "name": {
+      "ar": "كنافة بالقشطة",
+      "en": "Kunafa with cream"
+     },
+     "desc": {
+      "ar": "طازجة"
+     },
+     "available": true,
+     "price": 70
+    },
+    {
+     "id": "i6",
+     "name": {
+      "ar": "بسبوسة بالمكسرات",
+      "en": "Basbousa with nuts"
+     },
+     "desc": {
+      "ar": "قطعة كبيرة"
+     },
+     "available": true,
+     "price": 35
+    },
+    {
+     "id": "i7",
+     "name": {
+      "ar": "أم علي",
+      "en": "Om Ali"
+     },
+     "desc": {
+      "ar": "طاجن فرن"
+     },
+     "available": true,
+     "price": 65
+    },
+    {
+     "id": "i8",
+     "name": {
+      "ar": "بقلاوة مشكلة",
+      "en": "Mixed baklava"
+     },
+     "desc": {
+      "ar": "للنصف كيلو"
+     },
+     "available": true,
+     "price": 180
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "name": {
+    "ar": "مثلجات",
+    "en": "Ice cream"
+   },
+   "icon": "icecream",
+   "items": [
+    {
+     "id": "i9",
+     "name": {
+      "ar": "آيس كريم كوب",
+      "en": "Ice cream cup"
+     },
+     "desc": {
+      "ar": "3 سكوب"
+     },
+     "available": true,
+     "price": 55
+    },
+    {
+     "id": "i10",
+     "name": {
+      "ar": "وافل بالآيس كريم",
+      "en": "Waffle with ice cream"
+     },
+     "desc": {
+      "ar": "صوص شوكولاتة"
+     },
+     "available": true,
+     "price": 95
+    },
+    {
+     "id": "i11",
+     "name": {
+      "ar": "سندوتش دونات",
+      "en": "Donut sandwich"
+     },
+     "desc": {
+      "ar": "دونات ومثلجات"
+     },
+     "available": true,
+     "price": 80
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "name": {
+    "ar": "مشروبات",
+    "en": "Drinks"
+   },
+   "icon": "juice",
+   "items": [
+    {
+     "id": "i12",
+     "name": {
+      "ar": "ميلك شيك فراولة",
+      "en": "Strawberry milkshake"
+     },
+     "desc": {
+      "ar": ""
+     },
+     "available": true,
+     "price": 65
+    },
+    {
+     "id": "i13",
+     "name": {
+      "ar": "هوت شوكليت",
+      "en": "Hot chocolate"
+     },
+     "desc": {
+      "ar": ""
+     },
+     "available": true,
+     "price": 50
+    },
+    {
+     "id": "i14",
+     "name": {
+      "ar": "عصير مانجو",
+      "en": "Mango juice"
+     },
+     "desc": {
+      "ar": ""
+     },
+     "available": true,
+     "price": 55
+    }
+   ]
+  }
+ ]
+}
